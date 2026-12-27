@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "nsm_se",
+  "version": "${version}",
+  "name": "No Sword Magic (RPG Series Tweaks)",
+  "description": "Lets datapacks decide which Spell Engine spells need which weapon or held item, to cast the spell.",
+  "authors": [
+    "Fichte"
+  ],
+  "contact": {
+    "homepage": "https://github.com/ProfessorFichte/No-Sword-Magic",
+    "sources": "https://github.com/ProfessorFichte/No-Sword-Magic",
+    "issues": "https://github.com/ProfessorFichte/No-Sword-Magic/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/nsm_se/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.nsm_se.fabric.NsmSeModFabric"
+    ],
+    "client": [
+      "net.nsm_se.fabric.NsmSeModFabricClient"
+    ],
+    "fabric-datagen": [
+      "net.nsm_se.fabric.datagen.NsmDataGenerator"
+    ]
+  },
+  "mixins": [
+    "nsm_se.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "spell_engine": ">=1.10.9 <1.11"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/AShKd5XrTu",
+        "modmenu.kofi": "https://ko-fi.com/fichteee"
+      }
+    }
+  }
+}

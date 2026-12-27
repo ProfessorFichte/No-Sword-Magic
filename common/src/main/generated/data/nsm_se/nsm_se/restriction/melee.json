@@ -1,0 +1,35 @@
+{
+  "exclude_items": [
+    "#forcemaster_rpg:knuckles",
+    "#rpg_series:weapon_type/claymore",
+    "#rpg_series:weapon_type/mace",
+    "#rpg_series:weapon_type/hammer"
+  ],
+  "exclusive": true,
+  "group": "melee",
+  "items": [
+    "#minecraft:swords",
+    "#minecraft:axes",
+    "minecraft:mace",
+    "#rpg_series:weapon_type/sword",
+    "#rpg_series:weapon_type/spear",
+    "#rpg_series:weapon_type/dagger",
+    "#rpg_series:weapon_type/sickle",
+    "#rpg_series:weapon_type/double_axe",
+    "#rpg_series:weapon_type/glaive",
+    "#witcher_rpg:witcher_swords"
+  ],
+  "spells": [
+    "rogues:slice_and_dice",
+    "rogues:mutilate",
+    "rogues:throw",
+    "rogues:mortal_strike",
+    "berserker_rpg:apprehend",
+    "berserker_rpg:bloody_strike",
+    "berserker_rpg:northerners_guillotine",
+    "witcher_rpg:fast_attack",
+    "witcher_rpg:strong_attack",
+    "witcher_rpg:rend",
+    "witcher_rpg:whirl"
+  ]
+}

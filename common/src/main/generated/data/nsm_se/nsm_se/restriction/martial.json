@@ -1,0 +1,15 @@
+{
+  "exclusive": true,
+  "group": "martial",
+  "items": [
+    "#forcemaster_rpg:knuckles"
+  ],
+  "spells": [
+    "forcemaster_rpg:stonehand",
+    "forcemaster_rpg:belial_smashing",
+    "forcemaster_rpg:asal",
+    "forcemaster_rpg:baraqijal_esna",
+    "forcemaster_rpg:sonic_hand",
+    "forcemaster_rpg:nen_sphere"
+  ]
+}

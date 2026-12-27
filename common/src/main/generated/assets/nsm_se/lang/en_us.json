@@ -1,0 +1,20 @@
+{
+  "group.nsm_se.archery": "Archery",
+  "group.nsm_se.instrument": "Instrument",
+  "group.nsm_se.magic": "Magic",
+  "group.nsm_se.martial": "Martial",
+  "group.nsm_se.melee": "Melee",
+  "hud.nsm_se.locked": "This weapon only allows %s Spell Casting",
+  "hud.nsm_se.locked.generic": "This weapon can't cast this spell",
+  "hud.nsm_se.requires.generic": "Requires a different held item",
+  "spell.tooltip.nsm_se.access": "Allows %s Spell Casting",
+  "text.nsm_se.and": " & ",
+  "text.nsm_se.or": " or ",
+  "text.nsm_se.requires": "Requires %s",
+  "tooltip.nsm_se.requires.generic": "Requires a specific held item",
+  "weapon.nsm_se.archery": "Archery Weapon",
+  "weapon.nsm_se.instrument": "Instrument",
+  "weapon.nsm_se.magic": "Magic Weapon",
+  "weapon.nsm_se.martial": "Martial Weapon",
+  "weapon.nsm_se.melee": "Melee Weapon"
+}

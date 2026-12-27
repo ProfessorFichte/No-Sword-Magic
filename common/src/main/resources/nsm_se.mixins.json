@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "net.nsm_se.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+    "HudMessagesMixin",
+    "SpellTooltipMixin"
+  ],
+  "mixins": [
+    "SpellContainerSourceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

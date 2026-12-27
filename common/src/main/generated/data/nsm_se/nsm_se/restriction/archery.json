@@ -1,0 +1,16 @@
+{
+  "archetypes": [
+    "archery"
+  ],
+  "group": "archery",
+  "items": [
+    "#minecraft:enchantable/bow",
+    "#minecraft:enchantable/crossbow",
+    "#c:tools/bow",
+    "#c:tools/crossbow",
+    "#rpg_series:weapon_type/short_bow",
+    "#rpg_series:weapon_type/long_bow",
+    "#rpg_series:weapon_type/rapid_crossbow",
+    "#rpg_series:weapon_type/heavy_crossbow"
+  ]
+}

@@ -1,0 +1,39 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+issueTrackerURL = "https://github.com/ProfessorFichte/No-Sword-Magic/issues"
+license = "MIT"
+
+[[mods]]
+modId = "nsm_se"
+version = "${version}"
+displayName = "No Sword Magic (RPG Series Tweaks)"
+displayURL = "https://github.com/ProfessorFichte/No-Sword-Magic"
+logoFile = "assets/nsm_se/icon.png"
+authors = "Fichte"
+description = '''
+Lets datapacks decide which Spell Engine spells need which weapon or held item, to cast the spell.
+'''
+
+[[dependencies.nsm_se]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.nsm_se]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.nsm_se]]
+modId = "spell_engine"
+type = "required"
+versionRange = "[1.10.9,1.11)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "nsm_se.mixins.json"
